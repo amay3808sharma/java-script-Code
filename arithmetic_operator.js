@@ -1,0 +1,15 @@
+let a=5;
+let b=2;
+console.log("a+b= ",a+b);
+console.log("a-b= ",a-b);
+console.log("a/b= ",a/b);
+console.log("a*b= ",a*b);
+console.log("a%b= ",a%b);
+console.log("a power b= ",a**b);   
+console.log("Thank you");
+a++;
+console.log(a);
+a--;
+console.log(a);
+a--;
+console.log(a);

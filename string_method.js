@@ -1,0 +1,13 @@
+let str1="aman sharma";
+let str=str1.toUpperCase();
+console.log(str);
+let str2="SHARMA AMAN";
+let srt=str2.toLowerCase();
+console.log(srt);
+let str3="   white space remove     ";
+let trs=str3.trim();
+console.log(trs);
+console.log(str1.slice(1,4));
+console.log(str1.concat(str2));
+console.log(str1.charAt(0));
+console.log(str1.replace("sharma","vaishnav"));
